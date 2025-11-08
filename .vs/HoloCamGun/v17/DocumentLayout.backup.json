@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Thanh_Unity\\HoloCamGun\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|e:\\thanh_unity\\holocamgun\\assets\\scripts\\zoomcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\zoomcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|e:\\thanh_unity\\holocamgun\\assets\\scripts\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|E:\\Thanh_Unity\\HoloCamGun\\assets\\scripts\\esc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\esc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|E:\\Thanh_Unity\\HoloCamGun\\assets\\scripts\\weaponselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weaponselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\DropdownMatchByName.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DropdownMatchByName.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|E:\\Thanh_Unity\\HoloCamGun\\assets\\scripts\\multidisplayboot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DFCED6-A583-1C69-8C10-1A6CE271A41D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\multidisplayboot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Thanh_Unity\\HoloCamGun\\Assets\\PeppersGhostPyramid\\Assets\\Hologram Area\\Scripts\\Hologram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PeppersGhostPyramid\\Assets\\Hologram Area\\Scripts\\Hologram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\EnvironmentColorHotkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\EnvironmentColorHotkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\CameraZoomFarNear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CameraZoomFarNear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\RotateAndCycleChildren.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\RotateAndCycleChildren.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Thanh_Unity\\HoloCamGun\\Assets\\PeppersGhostPyramid\\Assets\\Example\\Script\\CubeAnimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PeppersGhostPyramid\\Assets\\Example\\Script\\CubeAnimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|e:\\thanh_unity\\holocamgun\\assets\\scripts\\settingpanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\settingpanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ZoomCamera.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\ZoomCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ZoomCamera.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\ZoomCamera.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ZoomCamera.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:47:52.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Setting.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\Setting.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Setting.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\Setting.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Setting.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:27:42.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SettingPanelController.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\SettingPanelController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SettingPanelController.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\SettingPanelController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SettingPanelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:27:33.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeaponSelector.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\WeaponSelector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WeaponSelector.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\WeaponSelector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WeaponSelector.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAQwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T07:06:44.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Hologram.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\PeppersGhostPyramid\\Assets\\Hologram Area\\Scripts\\Hologram.cs",
+              "RelativeDocumentMoniker": "Assets\\PeppersGhostPyramid\\Assets\\Hologram Area\\Scripts\\Hologram.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\PeppersGhostPyramid\\Assets\\Hologram Area\\Scripts\\Hologram.cs",
+              "RelativeToolTip": "Assets\\PeppersGhostPyramid\\Assets\\Hologram Area\\Scripts\\Hologram.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:21:06.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MultiDisplayBoot.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\MultiDisplayBoot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MultiDisplayBoot.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\MultiDisplayBoot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MultiDisplayBoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:17:01.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnvironmentColorHotkeys.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\EnvironmentColorHotkeys.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnvironmentColorHotkeys.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\EnvironmentColorHotkeys.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnvironmentColorHotkeys.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:57:47.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ESC.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\ESC.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ESC.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\ESC.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ESC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:13:34.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CameraZoomFarNear.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\CameraZoomFarNear.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraZoomFarNear.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\CameraZoomFarNear.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraZoomFarNear.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAQwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:11:02.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RotateAndCycleChildren.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\RotateAndCycleChildren.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RotateAndCycleChildren.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\RotateAndCycleChildren.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RotateAndCycleChildren.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:24:45.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DropdownMatchByName.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\DropdownMatchByName.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DropdownMatchByName.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\Scripts\\DropdownMatchByName.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DropdownMatchByName.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T02:51:28.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CubeAnimation.cs",
+              "DocumentMoniker": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\PeppersGhostPyramid\\Assets\\Example\\Script\\CubeAnimation.cs",
+              "RelativeDocumentMoniker": "Assets\\PeppersGhostPyramid\\Assets\\Example\\Script\\CubeAnimation.cs",
+              "ToolTip": "E:\\Thanh_Unity\\HoloCamGun\\Assets\\PeppersGhostPyramid\\Assets\\Example\\Script\\CubeAnimation.cs",
+              "RelativeToolTip": "Assets\\PeppersGhostPyramid\\Assets\\Example\\Script\\CubeAnimation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:39:02.175Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
